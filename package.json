@@ -1,0 +1,17 @@
+{
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "EC": "ts-node EmprestimoComDesconto.ts",
+    "EE": "ts-node EmprestimoEducacional.ts"
+  },
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": [
+      "node"
+    ],
+    "verbatimModuleSyntax": false
+  }
+}
